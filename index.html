@@ -3,96 +3,581 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sara Tahir - Portfolio</title>
+
+  <meta
+    name="description"
+    content="Portfolio of Sara Tahir, a software developer building thoughtful, user-focused web applications."
+  />
+
+  <title>Sara Tahir | Software Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
   <link rel="stylesheet" href="portfolio.css" />
 </head>
+
 <body>
-  <header>
-    <h1>Sara Tahir</h1>
-    <p>Software Developer</p>
 
-    <div class="social-links">
-  <a href="https://github.com/saratahir28" target="_blank" class="social-btn">
-    GitHub
-  </a>
-  <a href="https://www.linkedin.com/in/sara-tahir-81707aa2/" target="_blank" class="social-btn">
-    LinkedIn
-  </a>
-</div>
-  </header>
+  <nav class="nav">
+    <a href="#" class="logo">ST<span>.</span></a>
 
-  <section>
-    <div class="card">
-      <h2>About Me</h2>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Say hello</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-decoration hero-decoration-one"></div>
+      <div class="hero-decoration hero-decoration-two"></div>
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          👋 Hi, I'm Sara
+        </p>
+
+        <h1>
+          I build software that
+          <span>makes life a little easier.</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm a software developer who enjoys turning real-world problems
+          into thoughtful, reliable and genuinely useful products.
+        </p>
+
+        <p class="hero-personality">
+          Curious by nature. Persistent when debugging.
+          Very happy when the tests finally turn green.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary-button" href="#projects">
+            Explore my work ↓
+          </a>
+
+          <a
+            class="button secondary-button"
+            href="https://github.com/saratahir28"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
+
+          <a
+            class="button secondary-button"
+            href="https://www.linkedin.com/in/sara-tahir-81707aa2/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="content-section">
+
+      <p class="section-label">01 / About me</p>
+
+      <div class="about-grid">
+
+        <div>
+          <h2>
+            Code matters.
+            <br />
+            People do too.
+          </h2>
+        </div>
+
+        <div class="about-copy">
+
+          <p class="large-copy">
+            I didn't come into software because I wanted to spend my life
+            staring at semicolons.
+          </p>
+
+          <p>
+            I came into it because I love solving problems, learning how
+            things work and building things that are genuinely useful to
+            people.
+          </p>
+
+          <p>
+            Today I work across frontend and backend development, building
+            responsive applications, APIs, automated workflows and
+            user-focused features.
+          </p>
+
+          <p>
+            I particularly enjoy the part of development where the problem
+            isn't immediately obvious: debugging an unexpected behaviour,
+            following data through a system, understanding an unfamiliar
+            codebase or figuring out how several moving parts fit together.
+          </p>
+
+          <p>
+            My background working closely with people has also shaped the
+            developer I am. I care about clear communication, accessibility,
+            collaboration and remembering that there is an actual human at
+            the other end of the software we build.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- HOW I WORK -->
+    <section class="content-section values-section">
+
+      <p class="section-label">02 / How I work</p>
+
+      <h2>A few things you'll quickly learn about me.</h2>
+
+      <div class="values-grid">
+
+        <article class="value-card">
+          <span class="value-icon">🔎</span>
+          <h3>I ask why</h3>
+          <p>
+            Understanding the problem comes before reaching for the code.
+            I like knowing what we're solving and who we're solving it for.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <span class="value-icon">🧩</span>
+          <h3>I enjoy the tricky bits</h3>
+          <p>
+            Bugs, strange edge cases and unfamiliar systems don't scare me.
+            They're usually where the interesting learning happens.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <span class="value-icon">🤝</span>
+          <h3>I build with people</h3>
+          <p>
+            Good software is collaborative. I value thoughtful reviews,
+            questions, pair programming and explaining decisions clearly.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <span class="value-icon">🌱</span>
+          <h3>I'm always learning</h3>
+          <p>
+            I'm comfortable not knowing something yet. Give me a problem,
+            documentation and some time to investigate it.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="content-section">
+
+      <p class="section-label">03 / My toolbox</p>
+
+      <div class="skills-heading">
+        <h2>Things I build with.</h2>
+        <p>
+          Tools change. Problem solving doesn't.
+        </p>
+      </div>
+
+      <div class="skills-groups">
+
+        <div class="skill-group">
+          <h3>Frontend</h3>
+
+          <div class="skill-tags">
+            <span>JavaScript</span>
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Backend</h3>
+
+          <div class="skill-tags">
+            <span>Python</span>
+            <span>Django</span>
+            <span>Node.js</span>
+            <span>REST APIs</span>
+            <span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Quality & workflow</h3>
+
+          <div class="skill-tags">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Playwright</span>
+            <span>Vitest</span>
+            <span>CI/CD</span>
+            <span>Docker</span>
+            <span>Agile</span>
+            <span>Code Review</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="content-section projects-section">
+
+      <p class="section-label">04 / Selected work</p>
+
+      <div class="projects-heading">
+        <h2>Things I've built.</h2>
+
+        <p>
+          Some started as coursework. Some started as team problems.
+          All of them taught me something.
+        </p>
+      </div>
+
+
+      <!-- FEATURED PROJECT -->
+      <article class="project-card featured-project">
+
+        <div class="project-number">01</div>
+
+        <div class="project-content">
+
+          <p class="project-type">
+            FEATURED PROJECT · FULL STACK
+          </p>
+
+          <h3>Pair Scheduler</h3>
+
+          <p class="project-intro">
+            Taking the awkward back-and-forth out of arranging
+            pair-programming sessions.
+          </p>
+
+          <p>
+            A team-built scheduling platform that allows participants to
+            manage availability and arrange programming sessions, with
+            Google Calendar and Google Meet integration.
+          </p>
+
+          <p>
+            I worked across the Django backend and React frontend, including
+            booking rules, calendar integrations, API behaviour, testing and
+            production deployment.
+          </p>
+
+          <div class="project-tags">
+            <span>React</span>
+            <span>Django</span>
+            <span>REST API</span>
+            <span>Google Calendar API</span>
+            <span>PostgreSQL</span>
+          </div>
+
+          <a
+            href="https://pairscheduler-frontend.grads.hosting.cyf.academy/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Visit live project →
+          </a>
+
+        </div>
+
+      </article>
+
+
+      <div class="project-grid">
+
+        <article class="project-card">
+
+          <div class="project-number">02</div>
+
+          <p class="project-type">FULL STACK</p>
+
+          <h3>Live Chat App</h3>
+
+          <p class="project-intro">
+            A real-time chat experience where browsers remember who you are.
+          </p>
+
+          <p>
+            A full-stack chat application with persistent browser identity
+            and live messaging.
+          </p>
+
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>Node.js</span>
+            <span>APIs</span>
+          </div>
+
+          <a
+            href="https://saratahir-chatapp-frontend.grads.hosting.cyf.academy/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Visit live project →
+          </a>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-number">03</div>
+
+          <p class="project-type">ECOMMERCE</p>
+
+          <h3>ModexBags</h3>
+
+          <p class="project-intro">
+            An online shop built from the interface right through to checkout.
+          </p>
+
+          <p>
+            Responsive ecommerce site with dynamic products, shopping-cart
+            functionality and Snipcart checkout integration.
+          </p>
+
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>Tailwind CSS</span>
+            <span>Snipcart</span>
+          </div>
+
+          <a
+            href="https://modexbags-tailwindproject.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Visit live project →
+          </a>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-number">04</div>
+
+          <p class="project-type">FULL STACK</p>
+
+          <h3>Recipe Finder</h3>
+
+          <p class="project-intro">
+            Because deciding what to cook is hard enough already.
+          </p>
+
+          <p>
+            A full-stack application that searches live recipe data and
+            presents useful meal ideas through a simple interface.
+          </p>
+
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>Node.js</span>
+            <span>REST API</span>
+          </div>
+
+          <a
+            href="https://st-recipefinder.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Visit live project →
+          </a>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-number">05</div>
+
+          <p class="project-type">FRONTEND + API</p>
+
+          <h3>TV Show Explorer</h3>
+
+          <p class="project-intro">
+            Turning a huge catalogue of TV data into something easy to explore.
+          </p>
+
+          <p>
+            Browse, search and filter television shows and episodes using
+            live API data.
+          </p>
+
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>API</span>
+          </div>
+
+          <a
+            href="https://cyf-saratahir28-tv.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Visit live project →
+          </a>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-number">06</div>
+
+          <p class="project-type">JAVASCRIPT</p>
+
+          <h3>Calendar App</h3>
+
+          <p class="project-intro">
+            A responsive calendar built from the fundamentals.
+          </p>
+
+          <p>
+            An interactive calendar application created with HTML, CSS and
+            vanilla JavaScript.
+          </p>
+
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+
+          <a
+            href="https://piscinecalendarapp.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Visit live project →
+          </a>
+
+        </article>
+
+
+        <article class="project-card">
+
+          <div class="project-number">07</div>
+
+          <p class="project-type">LEARNING TOOL</p>
+
+          <h3>Spaced Repetition Tracker</h3>
+
+          <p class="project-intro">
+            A small application built around a very human problem:
+            forgetting things.
+          </p>
+
+          <p>
+            A learning tracker using browser local storage and custom state
+            management to help organise spaced-repetition practice.
+          </p>
+
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>Local Storage</span>
+            <span>State</span>
+          </div>
+
+          <a
+            href="https://saraspacerepitition.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            Visit live project →
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+
+      <p class="section-label">05 / Let's talk</p>
+
+      <h2>
+        Have an interesting problem?
+        <span>I'd love to hear about it.</span>
+      </h2>
+
       <p>
-        I am a Software Engineer with a strong foundation in web fundamentals and hands-on experience building responsive, user-focused applications. 
-        I have experience writing clean, scalable code using Agile practices, GitHub workflows, and collaborative version control within small teams. 
-        Alongside my technical skills, I bring a strong community-focused mindset, 
-        with experience supporting and communicating effectively with diverse users, and a commitment to creating accessible, reliable solutions that deliver a seamless user experience.
+        I'm always happy to talk about software, opportunities,
+        interesting projects or why something definitely worked yesterday.
       </p>
-    </div>
 
-    <div class="card">
-      <h2>Skills</h2>
-      <ul>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>HTML & Tailwind CSS</li>
-        <li>Node.js</li>
-        <li>REST API</li>
-        <li>Git & GitHub</li>
-        <li>Agile & Team Collaboration</li>
-        <li>Communication</li>
-        <li>Team Leadership</li>
-      </ul>
-    </div>
-  </section>
+      <a
+        href="mailto:saratahir34@gmail.com"
+        class="button contact-button"
+      >
+        Email me →
+      </a>
 
-  <section>
-    <h2>Projects</h2>
-    <div class="card">
-      <h3>Pair Scheduler App</h3>
-      <p>Scheduling Tool for Pair Programming </p>
-      <a href="https://pairscheduler-frontend.grads.hosting.cyf.academy/">Live Demo</a>
-    </div>
-    <div class="card">
-      <h3>Chat App</h3>
-      <p>Full-stack Live chat App</p>
-      <a href="https://saratahir-chatapp-frontend.grads.hosting.cyf.academy/">Live Demo</a>
-    </div>
-    <div class="card">
-      <h3>ModexBags</h3>
-      <p>Responsive ecommerce website built with HTML, Tailwind CSS, and JavaScript. Integrated Snipcart for dynamic product listings, cart functionality, and secure checkout flows. Simulated a production-ready online store.</p>
-      <a href="https://modexbags-tailwindproject.netlify.app/">Live Demo</a>
-    </div>
-    <div class="card">
-      <h3>Recipe App</h3>
-      <p>Full-stack recipe search tool using JavaScript, Node.js, and live API data.</p>
-      <a href="https://st-recipefinder.netlify.app/">Live Demo</a>
-    </div>
-    <div class="card">
-      <h3>TV Show Project</h3>
-      <p>Interface for browsing and filtering TV shows via API.</p>
-      <a href="https://cyf-saratahir28-tv.netlify.app/">Live Demo</a>
-    </div>
+    </section>
 
-    <div class="card">
-      <h3>Calendar App</h3>
-      <p>Responsive calendar built with HTML, CSS, and JavaScript.</p>
-      <a href="https://piscinecalendarapp.netlify.app/">Live Demo</a>
-    </div>
-
-    <div class="card">
-      <h3>Spaced Repetition Tracker</h3>
-      <p>Learning tracker using local storage and custom state management.</p>
-      <a href="https://saraspacerepitition.netlify.app/">Live Demo</a>
-    </div>
-    
-  </section>
+  </main>
 
   <footer>
-    <p>Contact: 
-      <a href="mailto:saratahir34@gmail.com">saratahir34@gmail.com</a>
+
+    <p>
+      Designed & built by Sara Tahir
+      <span>♥</span>
+    </p>
+
+    <p class="footer-joke">
+      Powered by curiosity, coffee and <code>git status</code>.
+    </p>
+
   </footer>
+
 </body>
 </html>
